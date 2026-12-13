@@ -1,0 +1,5 @@
+Hypothesis,Alternative (H1) statement,Test,Statistic,p-value,Decision
+H1,Median ROA differs across sectors,Kruskal–Wallis,"H = 102.4, df = 10, ε² = 0.19",< 0.001,Reject H0 (supported)
+H2,Median ROE differs across sectors,Kruskal–Wallis,"H = 55.1, df = 10, ε² = 0.10",< 0.001,Reject H0 (supported)
+H3,Higher equity multiplier goes with higher ROE,"Spearman, one-sided","ρ = 0.25, n = 468",< 0.001,Reject H0 (supported)
+H4,Company size is associated with ROA,"Spearman, two-sided","ρ = -0.38, n = 498",< 0.001,Reject H0 (supported)
