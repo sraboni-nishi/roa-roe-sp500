@@ -1,7 +1,7 @@
 # Return on Assets and Return on Equity: A Company Comparison Across S&P 500 Sectors
 
 Project for **Application of Python in Business (0613-201)**, BBA in Accounting, Daffodil International University.
-Author: [Student Name] (ID [ ]) · Supervisor: [Supervisor Name]
+Author: Sraboni Akter Nishi (ID 252-58-057) · Supervisor: S.K.M. Shadekul Islam, Lecturer
 
 **Live dashboard:** https://[your-github-username].github.io/roa-roe-sp500/
 
